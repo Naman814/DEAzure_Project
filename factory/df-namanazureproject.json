@@ -1,0 +1,15 @@
+{
+	"name": "df-namanazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7ff60852-38a2-4487-9509-cfdc1de690f8",
+		"tenantId": "5ce1020c-984f-44ae-b3dd-da4763fa15e4"
+	}
+}
